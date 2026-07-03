@@ -1,0 +1,6 @@
+id: QmQtqAE3dKhT7jQHFVHUuP7YQyGatAQ5S2QPz4zMBnVaP8
+description: Domain for todo app
+tags: []
+fqdn: cvpal9ws0.blackhole.localtau
+certificate:
+    type: auto
